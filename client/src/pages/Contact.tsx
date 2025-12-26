@@ -96,7 +96,7 @@ export default function Contact() {
                     </div>
                     <div>
                       <h3 className="font-serif font-semibold text-lg">Visit Us</h3>
-                      <p className="text-muted-foreground">123 Event Ave, NY 10001</p>
+                      <p className="text-muted-foreground">123 Event Ave, NY 10001-4567</p>
                     </div>
                   </CardContent>
                 </Card>
