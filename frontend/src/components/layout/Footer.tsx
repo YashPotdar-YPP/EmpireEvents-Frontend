@@ -8,19 +8,13 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {/* Brand Info */}
           <div className="space-y-4">
-            <h3 className="font-serif text-2xl font-bold text-primary">Lumina Events</h3>
+            <h3 className="font-serif text-2xl font-bold text-primary">Empire Events</h3>
             <p className="text-muted-foreground max-w-xs">
               Crafting unforgettable moments with elegance and precision. Your dream event, perfectly executed.
             </p>
             <div className="flex gap-4">
               <a href="#" className="text-muted-foreground hover:text-primary transition-colors">
                 <Instagram className="h-5 w-5" />
-              </a>
-              <a href="#" className="text-muted-foreground hover:text-primary transition-colors">
-                <Facebook className="h-5 w-5" />
-              </a>
-              <a href="#" className="text-muted-foreground hover:text-primary transition-colors">
-                <Twitter className="h-5 w-5" />
               </a>
             </div>
           </div>
@@ -53,22 +47,22 @@ export function Footer() {
             <ul className="space-y-3">
               <li className="flex items-center gap-2 text-muted-foreground">
                 <MapPin className="h-4 w-4 text-primary" />
-                <span>123 Event Avenue, Creative District, NY 10001-4567</span>
+                <span>Mhasoba Mandir, Kale Padal Rd, Colony Number 4, Hadapsar, Pune, Maharashtra 411028</span>
               </li>
               <li className="flex items-center gap-2 text-muted-foreground">
                 <Phone className="h-4 w-4 text-primary" />
-                <span>+1 (555) 123-4567</span>
+                <span>+91 7620251372</span>
               </li>
               <li className="flex items-center gap-2 text-muted-foreground">
                 <Mail className="h-4 w-4 text-primary" />
-                <span>hello@luminaevents.com</span>
+                <span>aniketbhagat@gmail.com</span>
               </li>
             </ul>
           </div>
         </div>
-        
+
         <div className="border-t mt-12 pt-8 text-center text-sm text-muted-foreground">
-          <p>&copy; {new Date().getFullYear()} Lumina Events. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Emipre Events. All rights reserved.</p>
         </div>
       </div>
     </footer>

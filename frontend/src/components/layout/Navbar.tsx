@@ -19,7 +19,7 @@ export function Navbar() {
       <div className="container mx-auto px-4 h-16 flex items-center justify-between">
         <Link href="/">
           <a className="font-serif text-2xl font-bold tracking-tight text-primary">
-            Lumina Events
+            Empire Events
           </a>
         </Link>
 
